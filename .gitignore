@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Browser
+browser_data/
+
+# Google API
+credentials.json
+token.json
+
+# Environment
+.env
+
+# Database
+reviews.db
+data/
+
+# Logs
+logs/
+
+# HTML
+page.html
+
+# macOS
+.DS_Store
+
+.DS_Store
